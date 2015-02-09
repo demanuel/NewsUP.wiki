@@ -16,5 +16,5 @@ If you know your way around perl and windows, you can use strawberry perl
 * String-CRC32
 
 6- Just run it:
-* running: ![Running on windows](http://imgur.com/nnztRZY)
-* upload finished: ![upload finished](http://imgur.com/JtTcORH)
+* running: ![Running on windows](http://i.imgur.com/nnztRZY.png)
+* upload finished: ![upload finished](http://i.imgur.com/JtTcORH.png)
