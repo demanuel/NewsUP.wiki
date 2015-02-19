@@ -5,16 +5,16 @@ To run on windows, i recommend to use [ActivePerl from ActiveState](http://www.a
 If you know your way around perl and windows, you can use strawberry perl
 
 ##Active Perl
-1- Download the [activeperl's community edition](http://downloads.activestate.com/ActivePerl/releases/5.20.1.2000/ActivePerl-5.20.1.2000-MSWin32-x86-64int-298557.msi)
-2- Install it (it should be next, next, next... :-) )
-3- Launch PPM (package management utility) by running "ppm" without any command line arguments or by the start menu. [More info](http://docs.activestate.com/activeperl/5.12/faq/ActivePerl-faq2.html)
-4- Optional step: upgrade all the upgradable packages
-5- Almost all required packages are installed by default, however some are missing. So select the following:
+1. Download the [activeperl's community edition](http://downloads.activestate.com/ActivePerl/releases/5.20.1.2000/ActivePerl-5.20.1.2000-MSWin32-x86-64int-298557.msi)
+2. Install it (it should be next, next, next... :-) )
+3. Launch PPM (package management utility) by running "ppm" without any command line arguments or by the start menu. [More info](http://docs.activestate.com/activeperl/5.12/faq/ActivePerl-faq2.html)
+4. Optional step: upgrade all the upgradable packages
+5. Almost all required packages are installed by default, however some are missing. So select the following:
 * Config-Tiny
 * Data-Dumper
 * IO-Socket-SSL
 * String-CRC32
 
-6- Just run it:
+6. Just run it:
 * running: ![Running on windows](http://i.imgur.com/nnztRZY.png)
 * upload finished: ![upload finished](http://i.imgur.com/JtTcORH.png)
