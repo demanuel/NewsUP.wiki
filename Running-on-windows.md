@@ -14,16 +14,18 @@ If you know your way around perl and windows, you can use strawberry perl
 * Data-Dumper
 * IO-Socket-SSL
 * Inline::C
-
-6. Just run it:
+6. Optional step: create a .config folder in the user's home, with a newsup.conf file. Please check the README for the options available 
+7. Just run it:
 * running: ![Running on windows](http://i.imgur.com/nnztRZY.png)
 * upload finished: ![upload finished](http://i.imgur.com/JtTcORH.png)
 
 
 ## Strawberry perl
-This is more unix like, so you won't have graphical interface for dependency installation. (it's easy :-) )
+This is more unix like, so you won't have graphical interface for dependency installation. (it's still easy :-) )
+
 1. Download the latest version of [strawberry perl](http://strawberryperl.com/)
 2. Install it (it should be next,next,next... :-) )
 3. open the CMD.exe (just write "cmd" and press enter on the startup menu )
 4. execute in order "cpan install Config::Tiny", "cpan install Inline::C" - I think the other ones are distributed, if you keep getting errors about unknown modules keep doing "cpan install <module>"
+5. Optional step: create a .config folder in the user's home, with a newsup.conf file. Please check the README for the options available
 6. Just run it!
