@@ -4,7 +4,7 @@ This page is to show the upload capacity of NewsUP.
 On a home connection with 30Mbit/s upload speed, NewsUP can use all the upload bandwidth available:
 
 ## Linux
-### 30MBit/s Upload
+### Line with 30MBit/s Upload
 * Command line
 ![Command line used](http://i.imgur.com/GWpj5pG.png)
 
