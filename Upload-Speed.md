@@ -39,6 +39,7 @@ The speeds shown in this section are the speeds achieved by the branch 'windows'
 ### Windows server 2012
 #### Gigabit connection
 **500mbit/s guaranteed**
+
 Upload through the IRC bot.
 
 * IRC bot report
