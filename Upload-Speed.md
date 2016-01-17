@@ -19,7 +19,8 @@ Usually NewsUP can use all the upload speed available. The upload speed depends 
   
 
 ## Linux
-### 30Mbit/s upload
+### Arch Linux
+#### 30Mbit/s upload
 **On a home connection with 30Mbit/s upload speed**
 * Command line
 ![Command line used](http://i.imgur.com/GWpj5pG.png)
@@ -30,3 +31,25 @@ Average 3.19 MBytes/s (25.52 Mbps)
 
 * File completion
 ![File completed on nzbindex.nl](http://i.imgur.com/TO53IAS.png)
+
+
+## Windows
+The speeds shown in this section are the speeds achieved by the branch 'windows'
+
+### Windows server 2012
+#### Gigabit connection
+**500mbit/s guaranteed**
+Upload through the IRC bot.
+
+* IRC bot report
+
+![IRC bot report to the channel where it is running](http://i.imgur.com/NuHXAFm.png)
+
+* Newsup processes (IRC bot uploading)
+
+![The processes running on the machine while uploading through the IRC bot](http://i.imgur.com/IOrJHnF.png)
+
+* Speed achieved
+
+Around 62.5 MBytes/s (500 Mbps)
+![Speed achieved](http://i.imgur.com/hnicgqf.png)
