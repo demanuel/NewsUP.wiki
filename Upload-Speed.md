@@ -56,4 +56,4 @@ Around 62.5 MBytes/s (500 Mbps)
 ![Speed achieved](http://i.imgur.com/hnicgqf.png)
 
 ## Unknown settings
-![nzbindex reporting speed](http://i.imgur.com/DhKGZkd.png)
+![nzbindex reporting speed](http://i.imgur.com/5oCq8hb.png)
