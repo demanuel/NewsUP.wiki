@@ -23,7 +23,7 @@ If you know your way around perl and windows, you can use strawberry perl
 ## Strawberry perl
 This is more unix like, so you won't have graphical interface for dependency installation. (it's still easy :-) )
 
-1. Download the latest version of [strawberry perl](http://strawberryperl.com/)
+1. Download the latest version of [strawberry perl](http://strawberryperl.com/) (This was tested with perl version 5.020)
 2. Install it (it should be next,next,next... :-) )
 3. open the CMD.exe (just write "cmd" and press enter on the startup menu )
 4. execute in order "cpan install Config::Tiny", "cpan install Inline::C" - I think the other ones are distributed, if you keep getting errors about unknown modules keep doing "cpan install <module>"
