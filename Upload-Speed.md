@@ -46,7 +46,7 @@ Dedicated server
 
 * File completion
 
-![File completion and speed](http://i.imgur.com/WbDdeZY.jpg)
+![File completion and speed](http://i.imgur.com/0XWOXEK.jpg)
 
 
 ## Windows
