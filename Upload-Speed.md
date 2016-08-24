@@ -32,6 +32,22 @@ Average 3.19 MBytes/s (25.52 Mbps)
 * File completion
 ![File completed on nzbindex.nl](http://i.imgur.com/TO53IAS.png)
 
+### Debian 8.5 Jessie
+#### Gigabit connection
+**250mbit/s guaranteed**
+
+Dedicated server
+
+* Speed achieved
+
+102.8 MBytes/s (868.48 Mbps)
+
+![Speed achieved](http://i.imgur.com/2XJsfWg.jpg)
+
+* File completion
+
+![File completion and speed](http://i.imgur.com/WbDdeZY.jpg)
+
 
 ## Windows
 The speeds shown in this section are the speeds achieved by the branch 'windows'
