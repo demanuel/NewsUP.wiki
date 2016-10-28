@@ -5,7 +5,7 @@ Usually NewsUP can use all the upload speed available. The upload speed depends 
 
 1. The OS.
 
-    a. Configuration (number of files open, firewall rules, network routes...)
+    a. Configuration (number of files open, firewall rules, network routes, [TCP tuning](https://en.wikipedia.org/wiki/TCP_tuning), ....)
 
     b. load (disk, cpu, internet)
 
