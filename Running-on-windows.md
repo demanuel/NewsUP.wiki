@@ -29,3 +29,8 @@ This is more unix like, so you won't have graphical interface for dependency ins
 4. execute in order "cpan install Config::Tiny", "cpan install Inline::C" - I think the other ones are distributed, if you keep getting errors about unknown modules keep doing "cpan install <module>"
 5. Optional step: create a .config folder in the user's home, with a newsup.conf file. Please check the README for the options available
 6. Just run it!
+
+## Cygwin
+Cygwin isn't recommended, because you'll have a lot of trouble to put it running as Inline::C requires GCC and GCC requires a lot of stuff(!) and there's no dependency manager in cygwin. 
+
+
