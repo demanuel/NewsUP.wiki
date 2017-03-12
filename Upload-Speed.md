@@ -17,6 +17,10 @@ Usually NewsUP can use all the upload speed available. The upload speed depends 
 
 4. The actual and real speed your line have. The speed usually isn't **guaranteed** or **dedicated** by the internet provider. The network routes, the distance and the latency from your USP also affects the speed you can achieve
   
+## Tips
+For some tips on how to improve the upload speed, please check [how to improve speed wiki page](XXXXXXXXXXXXXXXXXXX)
+
+
 
 ## Linux
 ### Arch Linux
