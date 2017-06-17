@@ -41,3 +41,14 @@ Open Preferences and go to Plugins. Make sure that you have the _Execute_ plugin
 Go to Preferences -> execute.
 
 Add a new command (`uploadit.sh`) for the Event "Torrent Complete". 
+
+
+
+# [qBittorrent](https://www.qbittorrent.org/)
+
+Go to tools -> options to open the options window.
+
+Select the Transfers option. Scroll down, and select "Execute an external application when a transfer finishes".
+Set the value to:
+
+<PATH_TO_UPLOADIT> "%R"
