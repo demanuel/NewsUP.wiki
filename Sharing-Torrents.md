@@ -1,3 +1,6 @@
+The goal of this page is to show how to achieve the goal of [Lift Cup](https://github.com/midgetspy/Lift-Cup) without any extra software required (besides the torrent client and NewsUP)
+
+
 # [rTorrent](https://github.com/rakshasa/rtorrent/)
 NewsUP is extremely configurable and it's possible to configure [rTorrent](https://github.com/rakshasa/rtorrent/) to invoke NewsUP when a torrent finishes uploading.
 
