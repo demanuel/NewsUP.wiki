@@ -30,3 +30,6 @@ If this happened before header check, than you did got a very bad luck (think on
 
 As the error says you tried to login on the server with invalid credentials.
 
+2. **You need to configure the option temp_dir in the configuration file**
+
+You're getting this error even when the option is configured in the newsup.conf file. This is because your configuration file isn't being found by the application. It should be in `~/.config/` folder
