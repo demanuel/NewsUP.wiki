@@ -18,4 +18,4 @@ Folder
 
 
 
-If newsup is correctly configured, then this is sufficient. 
+**If newsup is correctly configured, then this is sufficient.** 
