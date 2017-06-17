@@ -28,13 +28,13 @@ Just add to your settings file:
 
 Create the following bash script, and name it uploadit.sh:
 
-`
-#!/bin/bash
-torrentid=$1
-torrentname=$2
-torrentpath=$3
-<PATH_TO_UPLOADIT> -dir $torrentpath
-`
+
+> #!/bin/bash  
+> torrentid=$1  
+> torrentname=$2  
+> torrentpath=$3  
+> <PATH_TO_UPLOADIT> -dir $torrentpath
+
 
 Open Preferences and go to Plugins. Make sure that you have the _Execute_ plugin installed and enabled.
 
