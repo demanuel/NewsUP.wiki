@@ -21,26 +21,26 @@ NewsUP is extremely configurable and it's possible to configure [rTorrent](https
 ## Settings
 Just add to your settings file:
 
-`method.set_key = event.download.finished,uploadit,"execute.capture={<PATH_TO_UPLOADIT>,-dir,$d.base_path=}"`
+`method.set_key = event.download.finished,uploadit,"execute.capture={<PATH_TO_NEWSUP>,-dir,$d.base_path=}"`
 
 
 # [Deluge](http://deluge-torrent.org/)
 
-Create the following bash script, and name it uploadit.sh:
+Create the following bash script, and name it newsup.sh:
 
 
 > #!/bin/bash  
 > torrentid=$1  
 > torrentname=$2  
 > torrentpath=$3  
-> <PATH_TO_UPLOADIT> -dir $torrentpath
+> <PATH_TO_NEWSUP> -dir $torrentpath
 
 
 Open Preferences and go to Plugins. Make sure that you have the _Execute_ plugin installed and enabled.
 
 Go to Preferences -> execute.
 
-Add a new command (`uploadit.sh`) for the Event "Torrent Complete". 
+Add a new command (`newsup.sh`) for the Event "Torrent Complete". 
 
 
 
@@ -51,4 +51,4 @@ Go to tools -> options to open the options window.
 Select the Transfers option. Scroll down, and select "Execute an external application when a transfer finishes".
 Set the value to:
 
-<PATH_TO_UPLOADIT> "%R"
+<PATH_TO_NEWSUP> "%R"
