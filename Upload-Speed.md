@@ -24,7 +24,7 @@ For some tips on how to improve the upload speed, please check [how to improve s
 ## Linux
 ### Arch Linux
 #### 30Mbit/s upload
-**On a home connection with 30Mbit/s upload speed**
+**On a home connection with 30Mbit/s upload speed** (NewsUP v3)
 * Command line
 ![Command line used](http://i.imgur.com/GWpj5pG.png)
 
@@ -37,7 +37,7 @@ Average 3.19 MBytes/s (25.52 Mbps)
 
 ### Debian 8.5 Jessie
 #### Gigabit connection
-**250mbit/s guaranteed**
+**250mbit/s guaranteed** (NewsUP v3)
 
 Dedicated server
 
@@ -57,7 +57,7 @@ The speeds shown in this section are the speeds achieved by the branch 'windows'
 
 ### Windows server 2012
 #### Gigabit connection
-**500mbit/s guaranteed**
+**500mbit/s guaranteed** (NewsUP v3)
 
 Upload through the IRC bot.
 
@@ -74,5 +74,5 @@ Upload through the IRC bot.
 Around 62.5 MBytes/s (500 Mbps)
 ![Speed achieved](http://i.imgur.com/hnicgqf.png)
 
-## Unknown settings
+## Unknown settings (NewsUP v3)
 ![nzbindex reporting speed](http://i.imgur.com/5oCq8hb.png)
