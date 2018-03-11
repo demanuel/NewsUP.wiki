@@ -1,3 +1,5 @@
+# Scripts are no longer distributed with the latest version. 
+
 # Scripts
 This page will try to be more specific for the scripts distributed on the script folder.
 
