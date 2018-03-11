@@ -2,7 +2,7 @@ The goal of this page is to show how to achieve the goal of [Lift Cup](https://g
 
 **This page assumes that:**
 
-_<PATH_TO_UPLOADIT>_ is a valid path to uploadit script. Example: `/path/to/uploadit.pl`
+_<PATH_TO_NEWSUP>_ is a valid path to newsup. Example: `/path/to/newsup.pl`
 
 This assumes that the downloaded torrent contains the following structure:
 
