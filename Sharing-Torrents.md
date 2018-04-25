@@ -33,7 +33,7 @@ Create the following bash script, and name it newsup.sh:
 > torrentid=$1  
 > torrentname=$2  
 > torrentpath=$3  
-> <PATH_TO_NEWSUP> -dir $torrentpath
+> <PATH_TO_NEWSUP> -file $torrentpath
 
 
 Open Preferences and go to Plugins. Make sure that you have the _Execute_ plugin installed and enabled.
