@@ -51,4 +51,4 @@ Go to tools -> options to open the options window.
 Select the Transfers option. Scroll down, and select "Execute an external application when a transfer finishes".
 Set the value to:
 
-<PATH_TO_NEWSUP> "%R"
+<PATH_TO_NEWSUP> -file "%R"
