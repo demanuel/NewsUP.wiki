@@ -21,7 +21,7 @@ NewsUP is extremely configurable and it's possible to configure [rTorrent](https
 ## Settings
 Just add to your settings file:
 
-`method.set_key = event.download.finished,uploadit,"execute.capture={<PATH_TO_NEWSUP>,-dir,$d.base_path=}"`
+`method.set_key = event.download.finished,uploadit,"execute.capture={<PATH_TO_NEWSUP>,-file,$d.base_path=}"`
 
 
 # [Deluge](http://deluge-torrent.org/)
