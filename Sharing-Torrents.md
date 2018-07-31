@@ -76,3 +76,7 @@ Set the value to:
 
 
 Note: Change the newsup to point to the executable where you installed it.
+
+5. Add executable permissions to the file: 
+
+> chmod +x ~/.config/transmission/newsup.sh
