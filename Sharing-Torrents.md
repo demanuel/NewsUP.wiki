@@ -52,3 +52,27 @@ Select the Transfers option. Scroll down, and select "Execute an external applic
 Set the value to:
 
 <PATH_TO_NEWSUP> -file "%R"
+
+# [Transmission](https://transmissionbt.com/)
+
+1. Shutdown the client
+2. Go to ~/.config/transmission
+3. Edit the file settings.json and change the options:
+
+
+> "script-torrent-done-enabled": true, 
+
+> "script-torrent-done-filename": "~/.config/transmission/newsup.sh" 
+
+
+4. Create the file "~/.config/transmission/newsup.sh" with the following content:
+
+
+> #!/bin/bash 
+
+> set -xv 
+
+> xterm -e "newsup -f $TR_TORRENT_DIR/$TR_TORRENT_NAME ; echo \"Press Enter to close\"; read " 
+
+
+Note: Change the newsup to point to the executable where you installed it.
