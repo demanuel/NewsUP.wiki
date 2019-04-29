@@ -77,3 +77,20 @@ Message-Id: <124eqtqfs@adfsdhd3>
 #+END_SRC
 
 Organization is there. Path is there (whatever you put it there doesn't matter, even *not-for-mail* was replaced by storage.XXX.XXX)
+
+
+*** Q: Why don't you implement a random password feature?
+A: To support a random password feature, newsup would need to support the command line syntax of those programs that do the split of the files (at least rar and 7zip), making them as dependencies (imagine that they change the command line syntax - improbable, but that is not the point - then making, the certain versions of those programs, a dependency of newsup). Such functionality is also easily achieved with a bash script:
+
+Example:
+
+```
+#!/bin/bash
+
+RANDOM_PASSWORD=`tr -cd '[:alnum:]' < /dev/urandom | fold -w12 | head -n1`
+echo "Ranomd password: ${RANDOM_PASSWORD}"
+ZIP_CMD="split_cmd = 7z a -mx0 -v50m -t7z -p${RANDOM_PASSWORD} -- "
+sed -i "s/^split_cmd.*/${ZIP_CMD}/" ~/.config/newsup.conf
+newsup --metadata password=${RANDOM_PASSWORD} -f "$@"
+
+```
