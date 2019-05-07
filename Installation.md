@@ -12,12 +12,7 @@ A script that will create an ubuntu package is also distributed with newsup.
 
 open a terminal and do:
 
-> $ wget "https://raw.githubusercontent.com/demanuel/NewsUP/master/build_scripts/ubuntu/ubuntu.sh"
->
-> $ chmod +x ./ubuntu.sh
->
-> $ ./ubuntu.sh
->
+> $ curl -L https://raw.githubusercontent.com/demanuel/NewsUP/master/build_scripts/ubuntu/ubuntu.sh | bash
 
 
 If you have all the dependencies, then you shouldn't have no issues. You can now start using it by invoking `$ newsup`
