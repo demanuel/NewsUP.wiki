@@ -14,7 +14,7 @@ Examples on how to run newsUP. It should cover most of the cases. It's possible 
 
 * split the files, par2 and upload them
 
-`newsup --file <file> --par2 --splitnpar 
+`newsup --file <file> --par2 --splitnpar`
 
 * split the files, and upload them, without creating par2 files
 
