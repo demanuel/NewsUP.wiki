@@ -16,7 +16,7 @@ Folder
 
 
 # [rTorrent](https://github.com/rakshasa/rtorrent/)
-NewsUP is extremely configurable and it's possible to configure [rTorrent](https://github.com/rakshasa/rtorrent/) to invoke NewsUP when a torrent finishes uploading.
+NewsUP is extremely configurable and it's possible to configure [rTorrent](https://github.com/rakshasa/rtorrent/) to invoke NewsUP when a torrent finishes downloading.
 
 ## Settings
 Just add to your settings file:
