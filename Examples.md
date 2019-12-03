@@ -88,4 +88,7 @@ Examples on how to run newsUP. It should cover most of the cases. It's possible 
 
 `newsup --file <file> --nfo </path/to/newsup.nfo>`
 
+* Checking the status of a nzb and his contents
+
+`newsup --check <nzb_file>`
 
