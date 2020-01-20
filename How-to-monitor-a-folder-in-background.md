@@ -18,4 +18,4 @@ if you want to stop monitoring the folder: `./newsup_monitor.sh -s`
 
 
 
-Please also take a look into the page how to share torrents.
+Please also take a look into the page how to [share torrents](https://github.com/demanuel/NewsUP/wiki/Sharing-Torrents)
